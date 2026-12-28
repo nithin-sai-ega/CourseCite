@@ -1,4 +1,4 @@
-"""Score the search on the saved questions.
+"""Score both searches on the saved questions, and compare them.
 
 Run from the project folder:  python -m coursecite.evaluate
 
@@ -10,6 +10,7 @@ import argparse
 import json
 
 from coursecite.download import ROOT
+from coursecite.hybrid import KeywordSearch, hybrid_search
 from coursecite.search import open_index, vector_search
 
 QUESTIONS = ROOT / "eval" / "questions.json"
@@ -67,16 +68,23 @@ def main():
 
     questions = [q for q in json.loads(QUESTIONS.read_text(encoding="utf-8")) if q["split"] == split]
     collection = open_index()
-    scores = score_search(lambda question: vector_search(collection, question, K), questions)
+    keyword = KeywordSearch(collection)
+    searches = {
+        "vector": lambda question: vector_search(collection, question, K),
+        "hybrid": lambda question: hybrid_search(collection, keyword, question, K),
+    }
+    scores = {name: score_search(search, questions) for name, search in searches.items()}
 
-    for row in scores["rows"]:
-        print(f"{row['id']}  rank {row['rank'] or '-'}  {row['question']}")
-    print(f"\nvector: Hit@{K} {scores['hits']} of {scores['questions']}, MRR {scores['mrr']}")
+    print("id   vector  hybrid  question")
+    for old, new in zip(scores["vector"]["rows"], scores["hybrid"]["rows"]):
+        print(f"{old['id']}  {old['rank'] or '-':>6}  {new['rank'] or '-':>6}  {old['question']}")
+    print()
 
     RESULTS.mkdir(exist_ok=True)
-    path = RESULTS / f"search_{split}_vector.json"
-    path.write_text(json.dumps(scores, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"saved to {path.relative_to(ROOT)}")
+    for name, score in scores.items():
+        print(f"{name}: Hit@{K} {score['hits']} of {score['questions']}, MRR {score['mrr']}")
+        path = RESULTS / f"search_{split}_{name}.json"
+        path.write_text(json.dumps(score, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

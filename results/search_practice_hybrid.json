@@ -1,0 +1,116 @@
+{
+  "questions": 9,
+  "hits": 9,
+  "hit@5": 1.0,
+  "mrr": 0.806,
+  "rows": [
+    {
+      "id": "q01",
+      "question": "What do I need before CS344?",
+      "rank": 2,
+      "found": [
+        "01-198-452-formal-languages-and-automata#2",
+        "01-198-344-design-and-analysis-of-computer-algorithms#2",
+        "01-198-344-design-and-analysis-of-computer-algorithms#1",
+        "01-198-214-systems-programming#2",
+        "01-198-431-software-engineering#2"
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "can i take operating systems right after 211?",
+      "rank": 2,
+      "found": [
+        "01-198-214-systems-programming#2",
+        "01-198-416-operating-systems-design#2",
+        "01-198-416-operating-systems-design#1",
+        "01-198-211-computer-architecture#2",
+        "01-198-431-software-engineering#2"
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "What are the prereqs for computer security?",
+      "rank": 1,
+      "found": [
+        "01-198-419-computer-security#2",
+        "01-198-419-computer-security#3",
+        "01-198-419-computer-security#1",
+        "01-198-352-internet-technology#2",
+        "electives#3"
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "How many electives does the BS need?",
+      "rank": 4,
+      "found": [
+        "new-introductory-computer-science-course-sequence#13",
+        "electives#1",
+        "b-a-degree#1",
+        "b-s-degree#1",
+        "electives#5"
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "Does CS110 count toward the CS minor?",
+      "rank": 1,
+      "found": [
+        "minor-in-cs#1",
+        "minor-in-cs#2",
+        "b-s-degree#2",
+        "b-a-degree#2",
+        "new-introductory-computer-science-course-sequence#5"
+      ]
+    },
+    {
+      "id": "q15",
+      "question": "CS111 is gone. What do I take now?",
+      "rank": 1,
+      "found": [
+        "new-introductory-computer-science-course-sequence#9",
+        "new-introductory-computer-science-course-sequence#7",
+        "01-198-110-introduction-to-computers-and-their-application#2",
+        "new-introductory-computer-science-course-sequence#8",
+        "01-198-103-introduction-to-computer-skills#1"
+      ]
+    },
+    {
+      "id": "q16",
+      "question": "I got a 4 on AP CSA. Which class can I sign up for?",
+      "rank": 1,
+      "found": [
+        "new-introductory-computer-science-course-sequence#5",
+        "new-introductory-computer-science-course-sequence#6",
+        "b-a-degree#3",
+        "b-s-degree#3",
+        "course-registration-and-special-permission#1"
+      ]
+    },
+    {
+      "id": "q20",
+      "question": "Which courses cover machine learning?",
+      "rank": 1,
+      "found": [
+        "01-198-461-machine-learning-principles#1",
+        "01-198-462-introduction-to-deep-learning#1",
+        "01-198-461-machine-learning-principles#2",
+        "01-198-461-machine-learning-principles#3",
+        "new-introductory-computer-science-course-sequence#12"
+      ]
+    },
+    {
+      "id": "q24",
+      "question": "How many credits is Data 101?",
+      "rank": 1,
+      "found": [
+        "01-198-142-data-101-data-literacy#1",
+        "01-198-142-data-101-data-literacy#4",
+        "01-198-112-data-structures-3#2",
+        "01-198-210-data-management-for-data-science#3",
+        "01-198-142-data-101-data-literacy#3"
+      ]
+    }
+  ]
+}
