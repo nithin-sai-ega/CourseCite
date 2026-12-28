@@ -1,0 +1,156 @@
+[
+  {
+    "id": "q01",
+    "type": "prerequisite",
+    "question": "What do I need before CS344?",
+    "found": true,
+    "reworded": false,
+    "answer": "The prerequisites for CS344 are CS112 and CS206 [2]. A grade below a \"C\" in a prerequisite course will not satisfy the requirement [2]. Note that CS112 is being retired and CS courses with CS112 as a prerequisite will have CS122 as a prerequisite instead [17][18], but the CS344 page itself still lists CS112 [2].",
+    "links": {
+      "2": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-344-design-and-analysis-of-computer-algorithms",
+      "17": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "18": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence"
+    },
+    "seconds": 2.0,
+    "input_tokens": 3335,
+    "output_tokens": 139
+  },
+  {
+    "id": "q02",
+    "type": "prerequisite",
+    "question": "can i take operating systems right after 211?",
+    "found": true,
+    "reworded": false,
+    "answer": "No. The listed prerequisite for CS416 is CS214, not CS211 [1]. CS214 requires CS112 with CS211 as a corequisite (or currently enrolled), and if you are currently enrolled in CS211 you need a prereq override to register for CS214 [2]. A grade below a C in CS214 will not satisfy the CS416 prerequisite [1].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-416-operating-systems-design",
+      "2": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-214-systems-programming"
+    },
+    "seconds": 5.2,
+    "input_tokens": 4128,
+    "output_tokens": 494
+  },
+  {
+    "id": "q03",
+    "type": "prerequisite",
+    "question": "What are the prereqs for computer security?",
+    "found": true,
+    "reworded": false,
+    "answer": "CS419 Computer Security requires 01:640:152, CS205 (required), and either CS416 or CS352 [1]. A grade below a \"C\" in a prerequisite course will not satisfy the requirement [1].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-419-computer-security"
+    },
+    "seconds": 2.0,
+    "input_tokens": 2966,
+    "output_tokens": 86
+  },
+  {
+    "id": "q09",
+    "type": "degree",
+    "question": "How many electives does the BS need?",
+    "found": true,
+    "reworded": false,
+    "answer": "The B.S. in Computer Science requires seven electives from a designated list of computer science and related disciplines, at least five of which must be taken at the New Brunswick Department of Computer Science (01:198:xxx), with at least two at the 300 level or above [2]. The B.A. requires five electives [3].",
+    "links": {
+      "2": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree",
+      "3": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree"
+    },
+    "seconds": 3.6,
+    "input_tokens": 4983,
+    "output_tokens": 111
+  },
+  {
+    "id": "q10",
+    "type": "degree",
+    "question": "Does CS110 count toward the CS minor?",
+    "found": true,
+    "reworded": false,
+    "answer": "No. The minor rules state that Computer Science 105, 107, 110, 170 or 405 cannot be credited toward a computer science minor [1]. CS110 also may not be used for major credit [3], and only courses that count toward the major may be counted toward the minor [1].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/minor-in-cs",
+      "3": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-110-introduction-to-computers-and-their-application"
+    },
+    "seconds": 3.2,
+    "input_tokens": 4393,
+    "output_tokens": 101
+  },
+  {
+    "id": "q15",
+    "type": "new_sequence",
+    "question": "CS111 is gone. What do I take now?",
+    "found": true,
+    "reworded": false,
+    "answer": "The department is retiring CS111 and CS112 and replacing them with CS120 (Introduction to Programming, 4 credits), CS121 (Introduction to Computer Science, 4 credits), and CS122 (Data Structures, 4 credits) [7]. The department will not offer CS111 starting Spring 2027 [1]. Students with D/F in CS111 in Fall 2026 may choose either CS120 or CS121 in Spring 2027 [1]. Students without coding knowledge must take CS120 before CS121, which assumes Java foundations, and students with Java, Python, or C++ experience wanting CS121 must take the placement test [9]. CS121's prerequisite is CS120 [13], and transfer students who received CS111 credit receive CS121 credit [2][4].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "2": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "4": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "7": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "9": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "13": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-121-introduction-to-computer-science"
+    },
+    "seconds": 2.8,
+    "input_tokens": 3170,
+    "output_tokens": 272
+  },
+  {
+    "id": "q16",
+    "type": "new_sequence",
+    "question": "I got a 4 on AP CSA. Which class can I sign up for?",
+    "found": true,
+    "reworded": false,
+    "answer": "An AP CSA score of 4 grants equivalency for CS120, which makes you eligible to register for CS121. CS120 does not fulfill a CS requirement [1]. Students with AP CSA scores of 4 are not required to take the placement exam for CS120 or CS121 [3][4].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "3": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree",
+      "4": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree"
+    },
+    "seconds": 2.7,
+    "input_tokens": 5551,
+    "output_tokens": 110
+  },
+  {
+    "id": "q20",
+    "type": "electives",
+    "question": "Which courses cover machine learning?",
+    "found": true,
+    "reworded": false,
+    "answer": "CS461: Machine Learning Principles covers machine learning, including linear models, support vector machines, regularization, and an introduction to deep learning [1]. CS462: Introduction to Deep Learning covers neural networks and modern deep learning methods, with a brief review of machine learning fundamentals [3]. CS439: Introduction to Data Science includes machine learning and data mining as one of its analysis topics [13]. CS440: Introduction to Artificial Intelligence lists Machine Learning (concept learning, connectionism) among its topics [12].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-461-machine-learning-principles",
+      "3": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-462-introduction-to-deep-learning",
+      "12": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-440-introduction-to-artificial-intelligence",
+      "13": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-439-introduction-to-data-science"
+    },
+    "seconds": 2.9,
+    "input_tokens": 5089,
+    "output_tokens": 194
+  },
+  {
+    "id": "q24",
+    "type": "general",
+    "question": "How many credits is Data 101?",
+    "found": true,
+    "reworded": false,
+    "answer": "CS142: Data 101: Data Literacy is 4 credits [1]. The hybrid version, CS143: Data 101: Data Literacy - Hybrid Version, is 3 credits [5].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-142-data-101-data-literacy",
+      "5": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-112-data-structures-3"
+    },
+    "seconds": 1.4,
+    "input_tokens": 4758,
+    "output_tokens": 80
+  },
+  {
+    "id": "q27",
+    "type": "refuse",
+    "question": "Are there open seats in CS344 right now?",
+    "found": false,
+    "reworded": true,
+    "answer": "I couldn't find that in the Rutgers CS pages I have. For open seats and class times, check the Schedule of Classes. For advice about your own degree, ask a CS advisor.",
+    "links": {},
+    "seconds": 3.0,
+    "input_tokens": 8060,
+    "output_tokens": 130
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "q04",
+    "type": "prerequisite",
+    "question": "Do I need linear algebra for the deep learning class?",
+    "found": true,
+    "reworded": false,
+    "answer": "Yes, the prerequisites for CS462 (Introduction to Deep Learning) include M 250 (Introductory Linear Algebra) [166].",
+    "links": {
+      "166": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-462-introduction-to-deep-learning"
+    },
+    "seconds": 1.3,
+    "input_tokens": 34725,
+    "output_tokens": 64
+  },
+  {
+    "id": "q05",
+    "type": "prerequisite",
+    "question": "What math do I need for computer graphics?",
+    "found": true,
+    "reworded": false,
+    "answer": "The prerequisite for CS428 Introduction to Computer Graphics is CS112 or 14:332:351; CALC2; 01:640:250 (Introductory Linear Algebra) [133]. The course description also says a course in numerical analysis, such as CS323, is recommended for students considering a career in graphics [133].",
+    "links": {
+      "133": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-428-introduction-to-computer-graphics"
+    },
+    "seconds": 1.3,
+    "input_tokens": 34720,
+    "output_tokens": 118
+  },
+  {
+    "id": "q06",
+    "type": "prerequisite",
+    "question": "I'm in 211 right now. Can I take systems programming at the same time?",
+    "found": true,
+    "reworded": false,
+    "answer": "Yes, CS214 (Systems Programming) can be taken while you are in CS211, but only as a corequisite: its prerequisite is CS112, with CS211 as a corequisite 'or currently enrolled' [83]. If you are currently enrolled in CS211, you will need a prereq override to register for CS214 [83].",
+    "links": {
+      "83": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-214-systems-programming"
+    },
+    "seconds": 1.5,
+    "input_tokens": 34731,
+    "output_tokens": 120
+  },
+  {
+    "id": "q07",
+    "type": "prerequisite",
+    "question": "What does software engineering require besides software methodology?",
+    "found": true,
+    "reworded": false,
+    "answer": "CS431 Software Engineering requires CS213 Software Methodology and one of CS314, CS336, CS352, or CS416 (or permission of instructor) [136].",
+    "links": {
+      "136": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-431-software-engineering"
+    },
+    "seconds": 1.1,
+    "input_tokens": 34722,
+    "output_tokens": 69
+  },
+  {
+    "id": "q08",
+    "type": "prerequisite",
+    "question": "What are the prerequisites for CS437?",
+    "found": true,
+    "reworded": false,
+    "answer": "The source for CS437 lists no prerequisites: \"This page does not list any prerequisites\" [139]. It also lists CS214 and CS336 as course links [139], but does not state them as prerequisites.",
+    "links": {
+      "139": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-437-database-systems-implementation"
+    },
+    "seconds": 1.2,
+    "input_tokens": 34721,
+    "output_tokens": 80
+  },
+  {
+    "id": "q11",
+    "type": "degree",
+    "question": "How are the elective requirements different for the BA and the BS?",
+    "found": true,
+    "reworded": false,
+    "answer": "The BS requires seven electives from a designated list, with at least five taken at the New Brunswick CS department (01:198:xxx) and at least two at the 300 level or above [1]. The BA requires five electives from the same designated list, with at least three taken at the New Brunswick CS department and at least two at the 300 level or above [4]. Both degrees also require the same residency rule that at least seven required and elective courses be taken in the department [1][4].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree",
+      "4": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree"
+    },
+    "seconds": 1.5,
+    "input_tokens": 34726,
+    "output_tokens": 155
+  },
+  {
+    "id": "q12",
+    "type": "degree",
+    "question": "What grades do I need to declare the CS major?",
+    "found": true,
+    "reworded": false,
+    "answer": "To declare the computer science major, you must achieve a grade of C or better in 01:640:151 (Calculus I for Physical Science Majors), 01:640:152 (Calculus II for Physical Science Majors), CS121, CS122, and CS205 [16]. If you received credit for courses equivalent to CS121, CS122, or 205, you must complete at least two courses in the New Brunswick Department of Computer Science (01:198:xxx) before being admitted to the major [16].",
+    "links": {
+      "16": "https://www.cs.rutgers.edu/academics/undergraduate/admission-to-the-major"
+    },
+    "seconds": 1.4,
+    "input_tokens": 34722,
+    "output_tokens": 170
+  },
+  {
+    "id": "q13",
+    "type": "degree",
+    "question": "Do I have to take physics or chem for the BS?",
+    "found": true,
+    "reworded": false,
+    "answer": "Yes, the B.S. in Computer Science requires either Physics courses 01:750:203,204,205,206 (or 123,124,227,229; or 271,272,275,276; or 201,202; or 193,194) or Chemistry courses 01:160:159,160,171 (or 161,162,171; or 163,164,171) [1]. The B.A. sources do not list this requirement [4].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree",
+      "4": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree"
+    },
+    "seconds": 1.3,
+    "input_tokens": 34724,
+    "output_tokens": 141
+  },
+  {
+    "id": "q14",
+    "type": "degree",
+    "question": "Can I use independent study for two of my electives?",
+    "found": true,
+    "reworded": false,
+    "answer": "No, at most one of a student's electives may be CS493 or CS494 (independent study) [10]. Independent study credit can satisfy an upper-level elective only if agreed upon in advance [167].",
+    "links": {
+      "10": "https://www.cs.rutgers.edu/academics/undergraduate/electives",
+      "167": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-493-independent-study-in-computer-science"
+    },
+    "seconds": 1.0,
+    "input_tokens": 34722,
+    "output_tokens": 77
+  },
+  {
+    "id": "q17",
+    "type": "new_sequence",
+    "question": "I got a D in CS111 in fall 2026. What should I take in the spring?",
+    "found": true,
+    "reworded": false,
+    "answer": "Source 25 says the department will not offer CS111 starting Spring 2027, and students who receive a D/F in CS111 in Fall 2026 may choose to take either CS120 or CS121 in Spring 2027 [25]. Source 18 says students without coding knowledge must take CS120 before CS121, and students with Java, Python, or C++ experience must take the placement test for CS121 [18]; source 22 says students not placing via AP CSA must take the online placement exam to register for CS121 [22]. Whether you should choose CS120 or CS121 is not something the sources decide for you, so check the guidance linked from source 25 or contact the CS undergraduate director [27].",
+    "links": {
+      "18": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "22": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "25": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "27": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence"
+    },
+    "seconds": 2.0,
+    "input_tokens": 34733,
+    "output_tokens": 233
+  },
+  {
+    "id": "q18",
+    "type": "new_sequence",
+    "question": "Does CS120 count toward the major?",
+    "found": true,
+    "reworded": false,
+    "answer": "No. CS120 does not count toward Computer Science major requirements; it is a preparatory course that earns SAS credit but not CS major credit [2][5][27]. CS120 also does not fulfill a CS requirement [21] and is not a required course for the B.S. or B.A. major [1][4].",
+    "links": {
+      "1": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree",
+      "2": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree",
+      "4": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree",
+      "5": "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree",
+      "21": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "27": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence"
+    },
+    "seconds": 1.2,
+    "input_tokens": 34720,
+    "output_tokens": 110
+  },
+  {
+    "id": "q19",
+    "type": "new_sequence",
+    "question": "The software methodology page says I need CS112, but I'm taking CS122. Is that okay?",
+    "found": true,
+    "reworded": false,
+    "answer": "Yes, according to the sources, CS122 replaces CS112 as a prerequisite: CS courses with CS112 as a prerequisite will have CS122 as a prerequisite [26]. CS213 Software Methodology lists CS112 as its prerequisite [80].",
+    "links": {
+      "26": "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "80": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-213-software-methodology"
+    },
+    "seconds": 1.2,
+    "input_tokens": 34737,
+    "output_tokens": 103
+  },
+  {
+    "id": "q21",
+    "type": "electives",
+    "question": "I want to learn about databases. What classes are there?",
+    "found": true,
+    "reworded": false,
+    "answer": "Database-related courses in the sources include CS336 Principles of Information and Data Management, which covers relational databases, conceptual modeling, and DBMS services such as transactions and security [100], and CS437 Database Systems Implementation, which covers implementing relational database components like indexing, query evaluation, and concurrency control [138]. CS336 requires 01:640:152, CS112, and CS205 or 14:332:312 [101], and CS437 lists no prerequisites but links to CS214 and CS336 [139]. CS210 Data Management for Data Science also covers relational databases and SQL, and is listed as an elective [71][10].",
+    "links": {
+      "10": "https://www.cs.rutgers.edu/academics/undergraduate/electives",
+      "71": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-210-data-management-for-data-science",
+      "100": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-336-principles-of-information-and-data-management",
+      "101": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-336-principles-of-information-and-data-management",
+      "138": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-437-database-systems-implementation",
+      "139": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-437-database-systems-implementation"
+    },
+    "seconds": 2.0,
+    "input_tokens": 34723,
+    "output_tokens": 220
+  },
+  {
+    "id": "q22",
+    "type": "electives",
+    "question": "Is there a class about robots?",
+    "found": true,
+    "reworded": false,
+    "answer": "Yes, CS460: Introduction to Computational Robotics is a course about robots, offered in the Fall, providing a general introduction to robotics from a computational perspective with a focus on mobile robots [158]. It lists no prerequisites, though its page links to CS206 - Introduction to Discrete Structures II [159].",
+    "links": {
+      "158": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-460-introduction-to-computational-robotics",
+      "159": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-460-introduction-to-computational-robotics"
+    },
+    "seconds": 1.2,
+    "input_tokens": 34717,
+    "output_tokens": 118
+  },
+  {
+    "id": "q23",
+    "type": "electives",
+    "question": "Which classes talk about how computing affects society?",
+    "found": true,
+    "reworded": false,
+    "answer": "CS405 Seminar in Computers and Society studies the impact of computers on humans and society [111][113]. CS345 Algorithms in Society covers the social impacts of algorithmic decisions, including bias, fairness, and accountability [106]. CS110 Principles of Computer Science explores the impact of computing on society and culture, but may not be used for major credit [43][45]. CS142 and CS143 (Data 101) address the impact of data on society and privacy, and CS142 may not be used toward CS major credit [53][57][55][60].",
+    "links": {
+      "43": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-110-introduction-to-computers-and-their-application",
+      "45": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-110-introduction-to-computers-and-their-application",
+      "53": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-142-data-101-data-literacy",
+      "55": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-142-data-101-data-literacy",
+      "57": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-112-data-structures-3",
+      "60": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-112-data-structures-3",
+      "106": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-345-algorithms-in-society",
+      "111": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-405-seminar-in-computers-and-society",
+      "113": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-405-seminar-in-computers-and-society"
+    },
+    "seconds": 4.7,
+    "input_tokens": 34722,
+    "output_tokens": 722
+  },
+  {
+    "id": "q25",
+    "type": "general",
+    "question": "What programming language does CS107 use?",
+    "found": true,
+    "reworded": false,
+    "answer": "CS107 (Computing for Math and the Sciences) uses the computer language MATLAB as its primary vehicle, and MAPLE is also covered for symbolic equation manipulation. [40]",
+    "links": {
+      "40": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-107-computing-for-math-and-the-sciences"
+    },
+    "seconds": 0.9,
+    "input_tokens": 34719,
+    "output_tokens": 78
+  },
+  {
+    "id": "q26",
+    "type": "general",
+    "question": "How many credits is formal languages and automata?",
+    "found": true,
+    "reworded": false,
+    "answer": "CS452 Formal Languages and Automata is worth 3 credits. [155]",
+    "links": {
+      "155": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-452-formal-languages-and-automata"
+    },
+    "seconds": 0.8,
+    "input_tokens": 34721,
+    "output_tokens": 41
+  },
+  {
+    "id": "q28",
+    "type": "refuse",
+    "question": "Who is the best professor for data structures?",
+    "found": false,
+    "reworded": false,
+    "answer": "I couldn't find that in the Rutgers CS pages I have. For open seats and class times, check the Schedule of Classes. For advice about your own degree, ask a CS advisor.",
+    "links": {},
+    "seconds": 6.3,
+    "input_tokens": 34720,
+    "output_tokens": 52
+  },
+  {
+    "id": "q29",
+    "type": "refuse",
+    "question": "What are the requirements for the CS major at Rutgers Newark?",
+    "found": false,
+    "reworded": false,
+    "answer": "I couldn't find that in the Rutgers CS pages I have. For open seats and class times, check the Schedule of Classes. For advice about your own degree, ask a CS advisor.",
+    "links": {},
+    "seconds": 11.5,
+    "input_tokens": 34729,
+    "output_tokens": 94
+  },
+  {
+    "id": "q30",
+    "type": "refuse",
+    "question": "Will I graduate on time if I drop CS206?",
+    "found": false,
+    "reworded": false,
+    "answer": "I couldn't find that in the Rutgers CS pages I have. For open seats and class times, check the Schedule of Classes. For advice about your own degree, ask a CS advisor.",
+    "links": {},
+    "seconds": 8.8,
+    "input_tokens": 34724,
+    "output_tokens": 121
+  }
+]

@@ -33,3 +33,33 @@ After adding the section, each practice question was asked twice with 5, 10 and 
 - With 15, one of the two CS111 answers left out the placement test, so more text can also make the model skip a detail.
 - 15 was chosen with these same questions, so this is not proof that it is better in general.
 - Hit@5 was 9 of 9 the whole time. It checks for the right page, not the right section.
+
+# Final test: 20 unseen questions
+
+Run once. Nothing was tuned after seeing these results. 17 questions have an answer and 3 should be refused. Every answer was checked against the saved pages. The marks are in `final_marks.csv`.
+
+| Version | Facts correct | Link supports the answer | Refused correctly | Input tokens per question | Cost for all 20 |
+|---|---|---|---|---|---|
+| A: meaning search (the app) | 16 of 17 | 17 of 17 | 3 of 3 | 5,106 | 1.2 cents |
+| B: meaning + keyword search | 16 of 17 | 16 of 17 | 2 of 3 | 5,000 | 1.2 cents |
+| C: every page, no search | 16 of 17 | 17 of 17 | 3 of 3 | 34,723 | 7.1 cents |
+
+| Search | Hit@5 | MRR |
+|---|---|---|
+| A | 16 of 17 | 0.912 |
+| B | 16 of 17 | 0.941 |
+
+**What failed**
+
+- q08, prerequisites for CS437, failed in all three versions. The CS437 page leaves its prerequisites blank, but the CS214 and CS336 pages say they are prerequisites for it. All three versions had those pages, so this was the model, not the search.
+- q22 has a smaller form of the same problem. The answer is right, but it adds that CS460 lists no prerequisites, and the CS206 page mentions CS460.
+- q21 with B gave true prerequisites for CS437 but linked a page that does not state them. The code only checks that a source exists, so it did not catch this.
+- q30 with B said it could not answer, then gave related facts instead of the refusal message.
+
+**What this shows**
+
+- Keyword search made no clear difference. B ranked worse on the practice questions and slightly better here, because of one question (q08).
+- Both searches missed the electives page in the top 5 for q14. The app still answered correctly, because the model gets 15 chunks and the page was 7th.
+- Search was not needed for accuracy at this size. C was as good as A, but used about 7 times the input tokens. Search would matter more with more pages.
+- One question is worth 5 points out of 100 here, so small differences mean little.
+- The person who set the questions had read these pages, and the final questions were seen while the app was being built, although they were never scored or tuned on.

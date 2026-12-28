@@ -1,0 +1,212 @@
+{
+  "questions": 17,
+  "hits": 16,
+  "hit@5": 0.941,
+  "mrr": 0.941,
+  "rows": [
+    {
+      "id": "q04",
+      "question": "Do I need linear algebra for the deep learning class?",
+      "rank": 1,
+      "found": [
+        "01-198-462-introduction-to-deep-learning#3",
+        "01-198-462-introduction-to-deep-learning#2",
+        "01-198-462-introduction-to-deep-learning#1",
+        "01-198-461-machine-learning-principles#1",
+        "01-198-461-machine-learning-principles#4"
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "What math do I need for computer graphics?",
+      "rank": 1,
+      "found": [
+        "01-198-428-introduction-to-computer-graphics#2",
+        "01-198-428-introduction-to-computer-graphics#1",
+        "01-198-107-computing-for-math-and-the-sciences#1",
+        "01-198-428-introduction-to-computer-graphics#3",
+        "01-198-107-computing-for-math-and-the-sciences#3"
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "I'm in 211 right now. Can I take systems programming at the same time?",
+      "rank": 1,
+      "found": [
+        "01-198-214-systems-programming#2",
+        "01-198-214-systems-programming#1",
+        "01-198-211-computer-architecture#1",
+        "01-198-437-database-systems-implementation#3",
+        "01-198-462-introduction-to-deep-learning#3"
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "What does software engineering require besides software methodology?",
+      "rank": 1,
+      "found": [
+        "01-198-431-software-engineering#2",
+        "01-198-213-software-methodology#2",
+        "01-198-431-software-engineering#3",
+        "01-198-213-software-methodology#1",
+        "01-198-431-software-engineering#1"
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "What are the prerequisites for CS437?",
+      "rank": 1,
+      "found": [
+        "01-198-437-database-systems-implementation#2",
+        "01-198-214-systems-programming#2",
+        "01-198-336-principles-of-information-and-data-management#2",
+        "01-198-442-topics-in-computer-science#2",
+        "01-198-445-topics-in-computer-science#2"
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "How are the elective requirements different for the BA and the BS?",
+      "rank": 1,
+      "found": [
+        "b-a-degree#1",
+        "new-introductory-computer-science-course-sequence#13",
+        "b-a-degree#3",
+        "b-s-degree#1",
+        "b-s-degree#3"
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "What grades do I need to declare the CS major?",
+      "rank": 1,
+      "found": [
+        "admission-to-the-major#1",
+        "01-198-105-great-insights-in-computer-science#2",
+        "01-198-107-computing-for-math-and-the-sciences#2",
+        "b-s-degree#2",
+        "course-registration-and-special-permission#4"
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "Do I have to take physics or chem for the BS?",
+      "rank": 1,
+      "found": [
+        "b-s-degree#1",
+        "new-introductory-computer-science-course-sequence#13",
+        "b-s-degree#3",
+        "01-198-424-modeling-and-simulation-of-continuous-systems#3",
+        "new-introductory-computer-science-course-sequence#2"
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "Can I use independent study for two of my electives?",
+      "rank": null,
+      "found": [
+        "01-198-493-independent-study-in-computer-science#3",
+        "01-198-494-independent-study-in-computer-science#1",
+        "01-198-493-independent-study-in-computer-science#1",
+        "01-198-494-independent-study-in-computer-science#3",
+        "01-198-493-independent-study-in-computer-science#2"
+      ]
+    },
+    {
+      "id": "q17",
+      "question": "I got a D in CS111 in fall 2026. What should I take in the spring?",
+      "rank": 1,
+      "found": [
+        "new-introductory-computer-science-course-sequence#9",
+        "new-introductory-computer-science-course-sequence#7",
+        "new-introductory-computer-science-course-sequence#8",
+        "01-198-103-introduction-to-computer-skills#1",
+        "01-198-324-numerical-methods#1"
+      ]
+    },
+    {
+      "id": "q18",
+      "question": "Does CS120 count toward the major?",
+      "rank": 1,
+      "found": [
+        "b-s-degree#2",
+        "b-a-degree#2",
+        "new-introductory-computer-science-course-sequence#13",
+        "new-introductory-computer-science-course-sequence#5",
+        "01-198-105-great-insights-in-computer-science#2"
+      ]
+    },
+    {
+      "id": "q19",
+      "question": "The software methodology page says I need CS112, but I'm taking CS122. Is that okay?",
+      "rank": 1,
+      "found": [
+        "01-198-213-software-methodology#2",
+        "new-introductory-computer-science-course-sequence#10",
+        "b-s-degree#2",
+        "b-a-degree#2",
+        "01-198-431-software-engineering#2"
+      ]
+    },
+    {
+      "id": "q21",
+      "question": "I want to learn about databases. What classes are there?",
+      "rank": 1,
+      "found": [
+        "01-198-210-data-management-for-data-science#1",
+        "01-198-336-principles-of-information-and-data-management#1",
+        "01-198-210-data-management-for-data-science#4",
+        "01-198-142-data-101-data-literacy#2",
+        "01-198-437-database-systems-implementation#1"
+      ]
+    },
+    {
+      "id": "q22",
+      "question": "Is there a class about robots?",
+      "rank": 1,
+      "found": [
+        "01-198-460-introduction-to-computational-robotics#1",
+        "01-198-334-introduction-to-imaging-and-multimedia#1",
+        "01-198-105-great-insights-in-computer-science#3",
+        "01-198-405-seminar-in-computers-and-society#3",
+        "01-198-440-introduction-to-artificial-intelligence#3"
+      ]
+    },
+    {
+      "id": "q23",
+      "question": "Which classes talk about how computing affects society?",
+      "rank": 1,
+      "found": [
+        "01-198-405-seminar-in-computers-and-society#3",
+        "01-198-405-seminar-in-computers-and-society#1",
+        "01-198-110-introduction-to-computers-and-their-application#3",
+        "01-198-110-introduction-to-computers-and-their-application#1",
+        "01-198-142-data-101-data-literacy#2"
+      ]
+    },
+    {
+      "id": "q25",
+      "question": "What programming language does CS107 use?",
+      "rank": 1,
+      "found": [
+        "01-198-107-computing-for-math-and-the-sciences#1",
+        "01-198-107-computing-for-math-and-the-sciences#3",
+        "01-198-214-systems-programming#1",
+        "01-198-314-principles-of-programming-languages#1",
+        "01-198-213-software-methodology#1"
+      ]
+    },
+    {
+      "id": "q26",
+      "question": "How many credits is formal languages and automata?",
+      "rank": 1,
+      "found": [
+        "01-198-452-formal-languages-and-automata#3",
+        "01-198-452-formal-languages-and-automata#1",
+        "01-198-452-formal-languages-and-automata#2",
+        "01-198-344-design-and-analysis-of-computer-algorithms#2",
+        "01-198-314-principles-of-programming-languages#1"
+      ]
+    }
+  ]
+}

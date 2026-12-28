@@ -43,6 +43,12 @@ class Claude:
         self.client = anthropic.Anthropic()
         if not (self.client.api_key or self.client.auth_token or self.client.credentials):
             raise SystemExit("No API key found. Set ANTHROPIC_API_KEY, or put it in a .env file.")
+        self.input_tokens = self.output_tokens = 0
+
+    def count(self, response):
+        """Keep a running total of the tokens used."""
+        self.input_tokens += response.usage.input_tokens
+        self.output_tokens += response.usage.output_tokens
 
     def answer(self, question, sources):
         """Answer from the sources. The reply always has the shape of Reply."""
@@ -57,6 +63,7 @@ class Claude:
             output_format=Reply,
             messages=[{"role": "user", "content": f"{blocks}\n\nQuestion: {question}"}],
         )
+        self.count(response)
         if response.stop_reason != "end_turn":
             raise RuntimeError(f"The model stopped early: {response.stop_reason}")
         return response.parsed_output
@@ -69,5 +76,6 @@ class Claude:
             output_config={"effort": "low"},
             messages=[{"role": "user", "content": question}],
         )
+        self.count(response)
         text = "".join(block.text for block in response.content if block.type == "text").strip()
         return text or question
