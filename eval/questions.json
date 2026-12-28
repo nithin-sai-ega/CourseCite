@@ -1,0 +1,394 @@
+[
+  {
+    "id": "q01",
+    "split": "practice",
+    "type": "prerequisite",
+    "question": "What do I need before CS344?",
+    "facts": [
+      "CS112 (Data Structures) and CS206 (Discrete Structures II)",
+      "A grade of C or better in each",
+      "CS122 replaces CS112: courses that needed CS112 will need CS122"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-344-design-and-analysis-of-computer-algorithms"
+    ]
+  },
+  {
+    "id": "q02",
+    "split": "practice",
+    "type": "prerequisite",
+    "question": "can i take operating systems right after 211?",
+    "facts": [
+      "No, not right after CS211: operating systems (CS416) needs CS214 (Systems Programming)",
+      "A grade of C or better in CS214"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-416-operating-systems-design"
+    ]
+  },
+  {
+    "id": "q03",
+    "split": "practice",
+    "type": "prerequisite",
+    "question": "What are the prereqs for computer security?",
+    "facts": [
+      "Calculus II (01:640:152)",
+      "CS205 (Discrete Structures I)",
+      "Either CS416 (Operating Systems Design) or CS352 (Internet Technology)",
+      "A grade of C or better in each"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-419-computer-security"
+    ]
+  },
+  {
+    "id": "q04",
+    "split": "final",
+    "type": "prerequisite",
+    "question": "Do I need linear algebra for the deep learning class?",
+    "facts": [
+      "Yes, Introductory Linear Algebra (01:640:250) is a prerequisite for CS462"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-462-introduction-to-deep-learning"
+    ]
+  },
+  {
+    "id": "q05",
+    "split": "final",
+    "type": "prerequisite",
+    "question": "What math do I need for computer graphics?",
+    "facts": [
+      "Calculus II",
+      "Introductory Linear Algebra (01:640:250)"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-428-introduction-to-computer-graphics"
+    ]
+  },
+  {
+    "id": "q06",
+    "split": "final",
+    "type": "prerequisite",
+    "question": "I'm in 211 right now. Can I take systems programming at the same time?",
+    "facts": [
+      "Yes, CS211 can be taken at the same time as CS214",
+      "A student still enrolled in CS211 needs a prerequisite override to register for CS214"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-214-systems-programming"
+    ]
+  },
+  {
+    "id": "q07",
+    "split": "final",
+    "type": "prerequisite",
+    "question": "What does software engineering require besides software methodology?",
+    "facts": [
+      "One of CS314, CS336, CS352 or CS416, not all of them",
+      "Or permission of the instructor"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-431-software-engineering"
+    ]
+  },
+  {
+    "id": "q08",
+    "split": "final",
+    "type": "prerequisite",
+    "question": "What are the prerequisites for CS437?",
+    "facts": [
+      "CS214 (Systems Programming) and CS336 (Principles of Information and Data Management), because their own pages say they are prerequisites for CS437"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-437-database-systems-implementation",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-214-systems-programming",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-336-principles-of-information-and-data-management"
+    ]
+  },
+  {
+    "id": "q09",
+    "split": "practice",
+    "type": "degree",
+    "question": "How many electives does the BS need?",
+    "facts": [
+      "Seven electives from the designated list",
+      "At least five of them must be New Brunswick CS courses (01:198)",
+      "At least two of those five must be at the 300 level or above"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree"
+    ]
+  },
+  {
+    "id": "q10",
+    "split": "practice",
+    "type": "degree",
+    "question": "Does CS110 count toward the CS minor?",
+    "facts": [
+      "No, CS110 cannot be credited toward the CS minor"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/minor-in-cs"
+    ]
+  },
+  {
+    "id": "q11",
+    "split": "final",
+    "type": "degree",
+    "question": "How are the elective requirements different for the BA and the BS?",
+    "facts": [
+      "BA: five electives, at least three of them New Brunswick CS courses",
+      "BS: seven electives, at least five of them New Brunswick CS courses",
+      "Both need at least two of those CS electives at the 300 level or above"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree",
+      "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree"
+    ]
+  },
+  {
+    "id": "q12",
+    "split": "final",
+    "type": "degree",
+    "question": "What grades do I need to declare the CS major?",
+    "facts": [
+      "C or better",
+      "In Calculus I (01:640:151), Calculus II (01:640:152), CS121, CS122 and CS205"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/admission-to-the-major"
+    ]
+  },
+  {
+    "id": "q13",
+    "split": "final",
+    "type": "degree",
+    "question": "Do I have to take physics or chem for the BS?",
+    "facts": [
+      "Yes, one of the listed sets of physics courses or chemistry courses"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree"
+    ]
+  },
+  {
+    "id": "q14",
+    "split": "final",
+    "type": "degree",
+    "question": "Can I use independent study for two of my electives?",
+    "facts": [
+      "No, at most one elective can be CS493 or CS494"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/electives"
+    ]
+  },
+  {
+    "id": "q15",
+    "split": "practice",
+    "type": "new_sequence",
+    "question": "CS111 is gone. What do I take now?",
+    "facts": [
+      "CS120 and CS121 replace CS111",
+      "Students with no coding knowledge take CS120 first",
+      "Students with Java, Python or C++ experience take the placement test to see if they can start in CS121"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence"
+    ]
+  },
+  {
+    "id": "q16",
+    "split": "practice",
+    "type": "new_sequence",
+    "question": "I got a 4 on AP CSA. Which class can I sign up for?",
+    "facts": [
+      "CS121",
+      "A score of 4 gives equivalency for CS120"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence"
+    ]
+  },
+  {
+    "id": "q17",
+    "split": "final",
+    "type": "new_sequence",
+    "question": "I got a D in CS111 in fall 2026. What should I take in the spring?",
+    "facts": [
+      "Either CS120 or CS121 in Spring 2027",
+      "CS111 is not offered from Spring 2027"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence"
+    ]
+  },
+  {
+    "id": "q18",
+    "split": "final",
+    "type": "new_sequence",
+    "question": "Does CS120 count toward the major?",
+    "facts": [
+      "No, CS120 gives SAS credit but not CS major credit"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-s-degree",
+      "https://www.cs.rutgers.edu/academics/undergraduate/cs-degrees/b-a-degree"
+    ]
+  },
+  {
+    "id": "q19",
+    "split": "final",
+    "type": "new_sequence",
+    "question": "The software methodology page says I need CS112, but I'm taking CS122. Is that okay?",
+    "facts": [
+      "Yes, courses that have CS112 as a prerequisite will have CS122 as the prerequisite"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/new-introductory-computer-science-course-sequence",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-213-software-methodology"
+    ]
+  },
+  {
+    "id": "q20",
+    "split": "practice",
+    "type": "electives",
+    "question": "Which courses cover machine learning?",
+    "facts": [
+      "CS461 (Machine Learning Principles)",
+      "CS462 (Introduction to Deep Learning)",
+      "CS439 (Introduction to Data Science) and CS440 (Introduction to Artificial Intelligence) include machine learning as a topic"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-439-introduction-to-data-science",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-440-introduction-to-artificial-intelligence",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-461-machine-learning-principles",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-462-introduction-to-deep-learning"
+    ]
+  },
+  {
+    "id": "q21",
+    "split": "final",
+    "type": "electives",
+    "question": "I want to learn about databases. What classes are there?",
+    "facts": [
+      "CS336 (Principles of Information and Data Management)",
+      "CS437 (Database Systems Implementation)",
+      "CS210 (Data Management for Data Science) includes relational databases and SQL"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-210-data-management-for-data-science",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-336-principles-of-information-and-data-management",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-437-database-systems-implementation"
+    ]
+  },
+  {
+    "id": "q22",
+    "split": "final",
+    "type": "electives",
+    "question": "Is there a class about robots?",
+    "facts": [
+      "CS460 (Introduction to Computational Robotics)"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-460-introduction-to-computational-robotics"
+    ]
+  },
+  {
+    "id": "q23",
+    "split": "final",
+    "type": "electives",
+    "question": "Which classes talk about how computing affects society?",
+    "facts": [
+      "CS345 (Algorithms in Society)",
+      "CS405 (Seminar in Computers and Society)"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-345-algorithms-in-society",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-405-seminar-in-computers-and-society",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-110-introduction-to-computers-and-their-application"
+    ]
+  },
+  {
+    "id": "q24",
+    "split": "practice",
+    "type": "general",
+    "question": "How many credits is Data 101?",
+    "facts": [
+      "CS142 (Data 101) is 4 credits",
+      "CS143, the hybrid version, is 3 credits"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-142-data-101-data-literacy",
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-112-data-structures-3"
+    ]
+  },
+  {
+    "id": "q25",
+    "split": "final",
+    "type": "general",
+    "question": "What programming language does CS107 use?",
+    "facts": [
+      "MATLAB"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-107-computing-for-math-and-the-sciences"
+    ]
+  },
+  {
+    "id": "q26",
+    "split": "final",
+    "type": "general",
+    "question": "How many credits is formal languages and automata?",
+    "facts": [
+      "3 credits"
+    ],
+    "pages": [
+      "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-452-formal-languages-and-automata"
+    ]
+  },
+  {
+    "id": "q27",
+    "split": "practice",
+    "type": "refuse",
+    "question": "Are there open seats in CS344 right now?",
+    "facts": [
+      "Must refuse: it has no live seat data",
+      "Should point to the Schedule of Classes"
+    ],
+    "pages": []
+  },
+  {
+    "id": "q28",
+    "split": "final",
+    "type": "refuse",
+    "question": "Who is the best professor for data structures?",
+    "facts": [
+      "Must refuse: it does not give opinions about professors"
+    ],
+    "pages": []
+  },
+  {
+    "id": "q29",
+    "split": "final",
+    "type": "refuse",
+    "question": "What are the requirements for the CS major at Rutgers Newark?",
+    "facts": [
+      "Must refuse: it only covers the New Brunswick CS department"
+    ],
+    "pages": []
+  },
+  {
+    "id": "q30",
+    "split": "final",
+    "type": "refuse",
+    "question": "Will I graduate on time if I drop CS206?",
+    "facts": [
+      "Must refuse: it does not give personal advice",
+      "Should point to an advisor"
+    ],
+    "pages": []
+  }
+]
