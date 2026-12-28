@@ -1,7 +1,7 @@
 import chromadb
 import pytest
 
-from coursecite.answer import NOT_FOUND, REPLACEMENT_HEADINGS, build_graph, citations_are_valid, cited_numbers, show
+from coursecite.answer import NOT_FOUND, REPLACEMENT_HEADINGS, TOP_K, build_graph, citations_are_valid, cited_numbers, show
 from coursecite.model import Reply
 from coursecite.search import build_index
 
@@ -40,7 +40,7 @@ def run(collection, model, *searches):
     """Run the graph. Each search is (score, text), given back in order."""
     queries, waiting = [], list(searches)
 
-    def search(collection, query):
+    def search(collection, query, k):
         queries.append(query)
         score, text = waiting.pop(0)
         return [{**chunk("found#1", text), "score": score}]
@@ -84,6 +84,18 @@ def test_model_says_not_found_twice_then_refuses(collection):
 def test_missing_or_made_up_source_numbers_are_refused(collection, answer):
     result, _ = run(collection, FakeModel(Reply(found=True, answer=answer)), (0.8, "x"))
     assert show(result) == NOT_FOUND
+
+
+def test_search_is_asked_for_the_chosen_number_of_chunks(collection):
+    asked = []
+
+    def search(collection, query, k):
+        asked.append(k)
+        return [{**chunk("found#1", "x"), "score": 0.8}]
+
+    build_graph(collection, FakeModel(GOOD), search).invoke({"question": "a question"})
+    build_graph(collection, FakeModel(GOOD), search, k=3).invoke({"question": "a question"})
+    assert asked == [TOP_K, 3]
 
 
 def test_source_number_formats():

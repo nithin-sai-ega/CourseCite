@@ -20,6 +20,10 @@ from coursecite.search import open_index, vector_search
 # questions the lowest score was 0.66. Off-topic questions were mostly under 0.54.
 MIN_SCORE = 0.58
 
+# How many chunks the model gets. With 5 or 10, the practice question about machine
+# learning courses missed two that were a little further down the list.
+TOP_K = 15
+
 NOT_FOUND = (
     "I couldn't find that in the Rutgers CS pages I have. "
     "For open seats and class times, check the Schedule of Classes. "
@@ -29,7 +33,7 @@ NOT_FOUND = (
 # CS111 and CS112 are being replaced, but many course pages still name them.
 # When a result does, these parts of the new sequence page are added to it.
 OLD_COURSES = re.compile(r"\bCS11[12]\b")
-REPLACEMENT_HEADINGS = ["Pre-Requisites", "For CS faculty and Partner programs"]
+REPLACEMENT_HEADINGS = ["Pre-Requisites", "For CS faculty and Partner programs", "For prospective CS majors"]
 
 
 class State(TypedDict, total=False):
@@ -66,11 +70,11 @@ def citations_are_valid(answer, sources):
     return bool(numbers) and all(1 <= number <= len(sources) for number in numbers)
 
 
-def build_graph(collection, model, search=vector_search):
+def build_graph(collection, model, search=vector_search, k=TOP_K):
     """Connect the steps. The model and search are passed in, so tests can use fake ones."""
 
     def search_step(state):
-        return {"sources": search(collection, state.get("query") or state["question"])}
+        return {"sources": search(collection, state.get("query") or state["question"], k)}
 
     def answer_step(state):
         sources = add_replacement_rules(collection, state["sources"])
