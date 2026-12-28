@@ -1,0 +1,6 @@
+[server]
+# Only this computer can open the page. Every question uses the owner's API credit.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
